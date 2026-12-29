@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><title>Dropboard — Web3 Opportunities</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Find Web3 ambassador programs, brand content bounties, creator programs, grants and hackathons. Save your shortlist and apply with the organizers.">
+<link rel="icon" href="mark.svg"><link rel="preload" as="font" crossorigin href="Inter.woff2" type="font/woff2"><link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="night.css"></head><body>
+<header><div class="wrap head">
+<a href="./" class="wordmark"><img src="mark.svg" width="35" height="35" alt="">Dropboard</a>
+<nav aria-label="Main"><button id="explore" class="active"><i data-icon="compass"></i>Explore</button><button id="saved"><i data-icon="bookmark"></i>Saved<span id="savedCount"></span></button><button id="tracker"><i data-icon="tracker"></i>Tracker</button></nav>
+<div class="end"><button id="help" aria-label="How it works"><i data-icon="help"></i></button><button id="alerts" class="primary" aria-label="Daily Telegram alerts" aria-haspopup="dialog" title="Daily Telegram alerts"><i data-icon="bell"></i><span>Daily alerts</span></button><button id="share" aria-label="Share board"><i data-icon="share"></i><span>Share board</span></button></div>
+</div></header>
+<main>
+<section class="hero">
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="wrap intro">
+<h1>Web3 <span>opportunities</span></h1>
+<p>Find bounties, ambassador programs, and grants for your skills.</p>
+<form id="search" role="search"><i data-icon="search"></i><input type="search" id="query" aria-label="Search opportunities" placeholder="Search by project, skill, or keyword..." autocomplete="off"><kbd>/</kbd></form>
+</div></section>
+<section class="wrap body" aria-label="Opportunity directory">
+<div class="categories" id="tabs"></div>
+<div class="bar"><div id="feeds"><button data-feed="featured">Featured</button><button data-feed="alpha"><i data-icon="bolt"></i>Alpha feed</button><button data-feed="ending"><i data-icon="clock"></i>Ending soon</button><button data-feed="beginner"><i data-icon="sprout"></i>Beginner friendly</button><button data-feed="match"><i data-icon="spark"></i>AI Match</button></div>
+<div class="control"><button id="filter" class="border"><i data-icon="filter"></i>Filters<span id="filtercount"></span></button>
+<label class="border sort"><i data-icon="sort"></i><select id="sort" aria-label="Sort opportunities"><option value="">Default</option><option value="due">Deadline</option><option value="az">A to Z</option></select><i data-icon="down"></i></label>
+<div class="switch"><button id="grid" aria-label="Grid view" title="Grid view"><i data-icon="grid"></i></button><button id="list" aria-label="List view" title="List view"><i data-icon="list"></i></button></div></div></div>
+<div class="context"><span id="heading"></span><span id="count" aria-live="polite"></span><span id="note"></span><button id="custom" hidden>Edit skills</button></div><div id="activeFilters"></div><div id="results"></div>
+<div class="more"><button class="border" id="more">Show more <i data-icon="down"></i></button></div>
+</section></main>
+<footer><div class="wrap"><a href="./" class="wordmark"><img src="mark.svg" width="25" alt="">Dropboard</a><span><span id="last"></span></span><button id="about">About the listings</button></div></footer>
+<div id="torch" aria-hidden="true"></div><dialog id="modal" aria-labelledby="modalTitle"></dialog><div id="toast" role="status"></div>
+<script src="scene.js"></script><script src="data.js"></script><script src="icons.js"></script><script src="matcher.js"></script><script src="features.js"></script><script src="app.js"></script></body></html>
